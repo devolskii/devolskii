@@ -7,7 +7,7 @@
 ![Profile Views](https://komarev.com/ghpvc/?username=devolskii&style=flat-square&color=red)
 [![GitHub Follow](https://img.shields.io/github/followers/devolskii?style=flat-square&color=red&label=Follow)](https://github.com/devolskii)
 
-**Full-Stack Developer** and **MCA final year student at Jadavpur University** building resilient, performant, and accessible web systems. When I'm not writing code or tweaking my Linux environment, you'll find me jamming on my guitar, writing songs, or diving into revolutionary Marxism-Leninism (the Trotskyist kind).
+**Full-Stack Developer** and **MCA final year student at Jadavpur University**, training to become a **Forward Deployed Engineer**: someone who sits with real users, works out what they actually need, and ships the software that solves it. I build resilient, performant, and accessible web systems, and I'm increasingly wiring LLMs into practical tools, like an AI-driven lead pipeline in Python with Gemini, built hands-on with Claude Code. Picking up Go next. When I'm not writing code or tweaking my Arch setup, you'll find me jamming on my guitar, writing songs, or diving into revolutionary Marxism-Leninism (the Trotskyist kind).
 
 <img src="https://i.pinimg.com/originals/83/bc/05/83bc0502fd2d3ff09993bb73467279e8.gif" alt="LENIN" width="400" />
 
@@ -21,11 +21,11 @@
 
 🎓 **Education:** MCA @ Jadavpur University ('27) | B.Sc. CS @ BESC ('24)
 <br />
-💻 **Focus:** Full-stack web apps, performance, accessibility
+💻 **Focus:** Full-stack web apps, performance, accessibility — currently studying to become a Forward Deployed Engineer (FDE)
 <br />
 🎵 **Music:** Guitarist, Bengali rock vocalist, hip-hop enthusiast and rapper
 <br />
-⚙️ **Workflow:** Customizing Waybar, Matugen, Hyprlock, Neovim, and Arch dotfiles
+⚙️ **Workflow:** Agentic coding with Claude Code in the terminal, alongside Neovim on Arch (Waybar, Matugen, Hyprlock dotfiles)
 
 <br />
 
@@ -41,7 +41,7 @@
 
 #### Languages
 
-[![Languages](https://skillicons.dev/icons?i=ts,js,c,cpp,py,bash,html,css&theme=dark)](https://skillicons.dev)
+[![Languages](https://skillicons.dev/icons?i=ts,js,go,c,cpp,py,bash,html,css&theme=dark)](https://skillicons.dev)
 
 #### Frontend
 
@@ -63,6 +63,8 @@
 #### Systems & Workflow
 
 [![Systems](https://skillicons.dev/icons?i=arch,linux,neovim,vim,vscode,git,github,postman,vercel,netlify&theme=dark)](https://skillicons.dev)
+<br />
+![Claude Code](https://img.shields.io/badge/Claude_Code-D97757?style=for-the-badge&logo=claude&logoColor=white)
 
 </div>
 
@@ -117,6 +119,22 @@ _Modern responsive SPA storefront with optimized state architecture._
 
 Async caching to minimize network payload, lazy-loaded bundles, and global state management.
 
+<br />
+<br />
+
+#### 📨 [**Export Lead Automation**](https://github.com/devolskii/export-lead-automation)
+
+_End-to-end B2B buyer discovery, AI classification, and cold outreach pipeline._
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![Flask](https://img.shields.io/badge/Flask-000000?style=flat-square&logo=flask&logoColor=white)
+![Gemini](https://img.shields.io/badge/Gemini_AI-8E75B2?style=flat-square&logo=googlegemini&logoColor=white)
+![Gmail](https://img.shields.io/badge/Gmail_SMTP-D14836?style=flat-square&logo=gmail&logoColor=white)
+
+<br />
+
+Location-targeted lead harvesting (DuckDuckGo, Google CSE, Hunter.io), Gemini-powered Business vs. Individual classification, WYSIWYG HTML campaigns with inline CID images, and a Flask dashboard for analytics.
+
 </div>
 
 ---
@@ -140,32 +158,32 @@ Async caching to minimize network payload, lazy-loaded bundles, and global state
 
 ### 🎧 **Now Playing**
 
-<a href="https://open.spotify.com/album/3USVrx7nHuxP8BYhOa382j?si=3eMIc33dRDOS_GMH85hFLg"><img src="https://i.redd.it/0k2tizl3olyh1.jpeg" width="352" alt="sufr - calcuttakiss">
+<a href="https://open.spotify.com/album/3USVrx7nHuxP8BYhOa382j?si=3eMIc33dRDOS_GMH85hFLg"><img src="https://i.redd.it/0k2tizl3olyh1.jpeg" width="352" alt="sufr - calcuttakiss" /></a>
 <br />
-[sufr - calcuttakiss](https://open.spotify.com/album/3USVrx7nHuxP8BYhOa382j?si=3eMIc33dRDOS_GMH85hFLg)
+🌃 [sufr - calcuttakiss](https://open.spotify.com/album/3USVrx7nHuxP8BYhOa382j?si=3eMIc33dRDOS_GMH85hFLg)
 <br /><br /><br />
 
 <a href="https://open.spotify.com/album/5vPNBZgTGL4pWJ7LkFw3sx?si=e08YUc3PT0qXYFNXXK7iGA"><img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRfXYgGyxwqVyrGvRHlPjKpWozq_HU11HJDX9XAD7TnQFyzu3B4_mLbGzSc&s=10" width="352" alt="Avara - why do women jump in the fire?" /></a>
 <br />
-▶ [Avara - why do women jump in the fire?](https://open.spotify.com/album/5vPNBZgTGL4pWJ7LkFw3sx?si=e08YUc3PT0qXYFNXXK7iGA)
+🔥 [Avara - why do women jump in the fire?](https://open.spotify.com/album/5vPNBZgTGL4pWJ7LkFw3sx?si=e08YUc3PT0qXYFNXXK7iGA)
 <br /><br /><br />
 <a href="https://open.spotify.com/playlist/34bgvHkCb3XvYQSUzDbdA3?si=4c446a21ecee4d2c"><img src="https://image-cdn-ak.spotifycdn.com/image/ab67706c0000da849371a4a12b43a32b10cfa488" width="352" alt="making out with gwen stacy on earth-1218" /></a>
 <br />
-♫ [making out with gwen stacy on earth-1218](https://open.spotify.com/playlist/34bgvHkCb3XvYQSUzDbdA3?si=4c446a21ecee4d2c)
+🕷️ [making out with gwen stacy on earth-1218](https://open.spotify.com/playlist/34bgvHkCb3XvYQSUzDbdA3?si=4c446a21ecee4d2c)
 <br /><br /><br />
 <a href="https://open.spotify.com/playlist/3faVK6uATs2w9QuPXkb0Hx?si=6e3117f6a2834fac"><img src="https://image-cdn-ak.spotifycdn.com/image/ab67706c0000da849e8aaf5f201f6ca801f38875" width="352" alt="MELODIC MONK RAP" /></a>
 <br />
-⚡ [MELODIC MONK RAP](https://open.spotify.com/playlist/3faVK6uATs2w9QuPXkb0Hx?si=6e3117f6a2834fac)
+🧘 [MELODIC MONK RAP](https://open.spotify.com/playlist/3faVK6uATs2w9QuPXkb0Hx?si=6e3117f6a2834fac)
 
 <br /><br />
 <a href="https://open.spotify.com/playlist/42Mowsc2VTavCIlauKgS46?si=7fb0309269ea434c"><img src="https://image-cdn-ak.spotifycdn.com/image/ab67706c0000d72cbf89f61cf3e24a3c34416789" height="352" width="352" alt="This I Call Souled Out RnB" /></a>
 <br />
-⚡ [This I Call Souled Out RnB](https://open.spotify.com/playlist/42Mowsc2VTavCIlauKgS46?si=7fb0309269ea434c)
+🎷 [This I Call Souled Out RnB](https://open.spotify.com/playlist/42Mowsc2VTavCIlauKgS46?si=7fb0309269ea434c)
 
 <br /><br />
 <a href="https://open.spotify.com/playlist/6NEVaXWFTD9sKaiDfJEqm5?si=c7a02c7e52f044e1"><img src="https://mosaic.scdn.co/300/ab67616d00001e022c1f34ecc1929fb59908aad1ab67616d00001e026938311000a0e494a26986e5ab67616d00001e028940ac99f49e44f59e6f7fb3ab67616d00001e02e0436c2da0c63c4b5fec22fa" width="352" alt="Evergreen Heartbreaks" /></a>
 <br />
-⚡ [Evergreen Heartbreaks](https://open.spotify.com/playlist/6NEVaXWFTD9sKaiDfJEqm5?si=c7a02c7e52f044e1)
+💔 [Evergreen Heartbreaks](https://open.spotify.com/playlist/6NEVaXWFTD9sKaiDfJEqm5?si=c7a02c7e52f044e1)
 
 <img src="https://media1.giphy.com/media/3oKIPlzklaBp5mSyzK/giphy.gif" alt="KENDRICK LAMAR" width="400" />
 
