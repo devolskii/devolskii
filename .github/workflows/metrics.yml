@@ -11,6 +11,22 @@ jobs:
     permissions:
       contents: write
     steps:
+      # GitHub removed Projects (classic), which breaks the achievements plugin:
+      # https://github.com/lowlighter/metrics/issues/1706
+      # Patch the official image to drop that query. The action picks up the local
+      # "metrics:3.34.0" image because of "use_prebuilt_image: no" below.
+      # Remove this step and that option once the fix is released upstream.
+      - name: Patch metrics image
+        run: |
+          docker build -t metrics:3.34.0 - <<'EOF'
+          FROM ghcr.io/lowlighter/metrics:v3.34
+          RUN cd /metrics/source/plugins/achievements \
+            && sed -i '/^    projects(/,/^    }/d' queries/achievements.graphql \
+            && sed -i 's/user\.projects\.totalCount/0/; s/user\.projects\.nodes/user.projects?.nodes/' list/users.mjs \
+            && ! grep -q 'projects(' queries/achievements.graphql \
+            && ! grep -q 'user\.projects\.' list/users.mjs
+          EOF
+
       - name: Base stats
         uses: lowlighter/metrics@latest
         with:
@@ -18,6 +34,7 @@ jobs:
           user: devolskii
           template: classic
           filename: github-metrics.svg
+          use_prebuilt_image: no
           config_timezone: Asia/Kolkata
           base: header, activity, community, repositories, metadata
           base_indepth: yes
