@@ -32,13 +32,13 @@
 <div align="left">
 
 <img src="https://giffiles.alphacoders.com/206/206736.gif" align="left" alt="Mr Robot" width="380" />
-<img src="./assets/spacer.svg" align="left" alt="" width="20" height="215" />
+<img src="./assets/spacer-tall.svg" align="left" alt="" width="20" height="280" />
 
 🎓 **Education:** MCA @ Jadavpur University ('27) | B.Sc. CS @ BESC ('24)
 
 💻 **Focus:** Full-stack web apps, performance, accessibility — currently studying to become a Forward Deployed Engineer (FDE)
 
-🎵 **Music:** Guitarist, Bengali rock vocalist, hip-hop enthusiast and rapper
+🎵 **Music:** Rap, Rock, Hip Hop, Nu-Metal, pretty much everything
 
 ⚙️ **Workflow:** Agentic coding with Claude Code in the terminal, alongside Neovim on Arch (Waybar, Matugen, Hyprlock dotfiles)
 
