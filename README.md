@@ -12,7 +12,8 @@
 
 <div align="left">
 
-<img src="https://i.pinimg.com/originals/83/bc/05/83bc0502fd2d3ff09993bb73467279e8.gif" align="right" alt="LENIN" width="380" hspace="16" />
+<img src="https://i.pinimg.com/originals/83/bc/05/83bc0502fd2d3ff09993bb73467279e8.gif" align="right" alt="LENIN" width="380" />
+<img src="./assets/spacer.svg" align="right" alt="" width="20" height="215" />
 
 **Full-Stack Developer** and **MCA final year student at Jadavpur University**, training to become a **Forward Deployed Engineer**: someone who sits with real users, works out what they actually need, and ships the software that solves it. I build resilient, performant, and accessible web systems, and I'm increasingly wiring LLMs into practical tools, like an AI-driven lead pipeline in Python with Gemini, built hands-on with Claude Code. Picking up Go next. When I'm not writing code or tweaking my Arch setup, you'll find me jamming on my guitar, writing songs, or diving into revolutionary Marxism-Leninism (the Trotskyist kind).
 
@@ -30,7 +31,8 @@
 
 <div align="left">
 
-<img src="https://giffiles.alphacoders.com/206/206736.gif" align="left" alt="Mr Robot" width="380" hspace="16" />
+<img src="https://giffiles.alphacoders.com/206/206736.gif" align="left" alt="Mr Robot" width="380" />
+<img src="./assets/spacer.svg" align="left" alt="" width="20" height="215" />
 
 🎓 **Education:** MCA @ Jadavpur University ('27) | B.Sc. CS @ BESC ('24)
 
